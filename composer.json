@@ -1,0 +1,24 @@
+{
+    "name": "arout/rhapsody-security",
+    "description": "Security analyzer for Rhapsody apps: static checks (SQL injection, XSS, CSRF, mass assignment, hardcoded secrets) and an optional Nuclei/ZAP runner locked to localhost or a verified domain.",
+    "type": "rhapsody-module",
+    "license": "proprietary",
+    "require": {
+        "php": "^8.4.1",
+        "arout/rhapsody-core": "^1.0",
+        "nikic/php-parser": "^5.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "Arout\\RhapsodySecurity\\": "src/"
+        }
+    },
+    "extra": {
+        "rhapsody": {
+            "commands": [
+                "Arout\\RhapsodySecurity\\Commands\\ScanCommand",
+                "Arout\\RhapsodySecurity\\Commands\\DastCommand"
+            ]
+        }
+    }
+}

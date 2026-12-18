@@ -1,0 +1,13 @@
+{
+  "name": "arout/rhapsody-security",
+  "type": "rhapsody-module",
+  "version": "0.1.0",
+  "rhapsody_core": "^1.0",
+  "title": "Rhapsody Security Analyzer",
+  "description": "Developer tooling. Install with require-dev. Adds security:scan (static analysis with Rhapsody-specific fixes) and security:dast (Nuclei or ZAP against localhost or a domain you have verified).",
+  "category": "security",
+  "license": "proprietary",
+  "author": { "name": "Andrew Rout" },
+  "provider": "Arout\\RhapsodySecurity\\ModuleProvider",
+  "permissions": {}
+}
